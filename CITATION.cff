@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "LTEE variant calling"
+abstract: "Variant calling on three E. coli samples from the Long-Term Evolution Experiment"
+type: software
+authors:
+  - given-names: "Nashuha"
+    family-names: "Insani"
+    email: "nashuhainsani@gmail.com"
+    orcid: "https://orcid.org/0009-0000-6846-9575"
+repository-code: "https://github.com/nashuhainsani/ltee-project"
+license: MIT
+version: 0.1.0
+date-released: "2026-12-20"
